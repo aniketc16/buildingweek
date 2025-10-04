@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trends in AI Progress</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Futura', 'Futura PT', 'Century Gothic', 'Arial', sans-serif;
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            letter-spacing: -0.02em;
+        }
+        
+        .section {
+            margin-bottom: 80px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        .section:nth-child(2) { animation-delay: 0.1s; }
+        .section:nth-child(3) { animation-delay: 0.2s; }
+        .section:nth-child(4) { animation-delay: 0.3s; }
+        .section:nth-child(5) { animation-delay: 0.4s; }
+        .section:nth-child(6) { animation-delay: 0.5s; }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .intro-text {
+            font-size: 1.4rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px auto;
+            line-height: 1.8;
+        }
+        
+        .content-text {
+            font-size: 1.2rem;
+            max-width: 900px;
+            margin: 40px auto;
+            line-height: 1.8;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .clickable-image {
+            max-width: 100%;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 8px;
+        }
+        
+        .clickable-image:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .image-caption {
+            font-size: 1rem;
+            color: #666;
+            margin-top: 15px;
+            font-style: italic;
+        }
+        
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .intro-text {
+                font-size: 1.2rem;
+            }
+            
+            .content-text {
+                font-size: 1.1rem;
+            }
+            
+            .image-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Trends in AI Progress</h1>
+        
+        <div class="section">
+            <p class="intro-text">
+                In the 3 years since ChatGPT released, the capability and use of AI models has exploded. The question now is, what comes next?
+            </p>
+        </div>
+        
+        <div class="section">
+            <div class="image-container">
+                <a href="https://epoch.ai/benchmarks" target="_blank">
+                    <img src="https://i.imgur.com/90bXFYg.jpg" 
+                         alt="Frontier performance across benchmarks" 
+                         class="clickable-image"
+                         onerror="this.style.background='linear-gradient(to right, #f0f4f8, #e1e8ed)'; this.style.minHeight='400px';">
+                </a>
+                <p class="image-caption">AI performance on leading benchmarks</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <p class="content-text">
+                Frontier models are now able to reach human expert performance in mathematics and coding. Along with this increase in capability, we have seen an explosion in the use of chat models.
+            </p>
+            
+            <div class="image-container">
+                <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank">
+                    <img src="https://i.imgur.com/NyvrsCk.jpg" 
+                         alt="Organizations using AI in multiple functions" 
+                         class="clickable-image"
+                         onerror="this.style.background='linear-gradient(to right, #f8f9fa, #e9ecef)'; this.style.minHeight='400px';">
+                </a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <p class="content-text">
+                This improvement has been driven by an increase in the computing power used to train models, as well as breakthroughs in AI research that has made the allocation of this compute more efficient. A big step here was the discovery of 'scaling laws' - empirical relationships demonstrating that model capability scales with compute.
+            </p>
+            
+            <div class="image-grid">
+                <div class="image-container">
+                    <a href="https://epoch.ai/blog/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year" target="_blank">
+                        <img src="https://i.imgur.com/mGjgfPy.jpeg" 
+                             alt="Summary of compute trends in AI" 
+                             class="clickable-image"
+                             onerror="this.style.background='linear-gradient(to right, #f1f3f5, #dee2e6)'; this.style.minHeight='350px';">
+                    </a>
+                </div>
+                
+                <div class="image-container">
+                    <a href="https://epoch.ai/blog/algorithmic-progress-in-language-models" target="_blank">
+                        <img src="https://i.imgur.com/0ugRg3R.jpeg" 
+                             alt="Relative contribution of compute scaling and algorithmic progress" 
+                             class="clickable-image"
+                             onerror="this.style.background='linear-gradient(to right, #e3f2fd, #bbdefb)'; this.style.minHeight='350px';">
+                    </a>
+                    <p class="image-caption">The relative contribution of compute and algorithmic breakthroughs to AI progress.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <p class="content-text">
+                The future remains uncertain. We only have limited evidence of how LLMs using transformer architecture will continue to grow. AI development until now has been characterised by phases of explosive growth, followed by periods of slow progress known as 'AI Winters'. Will that prove true in this case too, if it turns out that current model architectures are unable to produce models that excel at the kind of long term messy tasks that are most useful in the real world? Or will the exponential trends that we have seen thus far continue? Only time will tell.
+            </p>
+            
+            <div class="image-container">
+                <a href="https://www.lesswrong.com/posts/PAYfmG2aRbdb74mEp/a-deep-critique-of-ai-2027-s-bad-timeline-models" target="_blank">
+                    <img src="https://i.imgur.com/YLvIxJX.jpeg" 
+                         alt="Six curves showing different AI growth trajectories" 
+                         class="clickable-image"
+                         onerror="this.style.background='linear-gradient(to right, #fafafa, #f5f5f5)'; this.style.minHeight='400px';">
+                </a>
+                <p class="image-caption">Different trajectories that are consistent with observed trends on AI growth.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Add smooth reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('.section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
